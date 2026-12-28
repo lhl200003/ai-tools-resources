@@ -13,6 +13,7 @@
 ### 图像 / 多媒体生成工具
 - Midjourney / Flux / Leonardo
 - Runway / Kling（视频生成）
+- [LobbyClip](https://www.lobbyclip.com/)：将朋友、情侣或宠物的两张照片制作成简短 AI 双人视频；一次性积分从 $4.99 起，Google 登录试用受时段、容量与服务可用性限制。
 - Suno / Udio（音乐生成）
 
 ### 学习 & 笔记相关
